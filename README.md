@@ -125,11 +125,11 @@ zepto-sales-dashboard/
 
 ## 👤 Author
 
-** D. Alla Rasool **
+** S. Arshad Basha**
 Data Analyst | Excel · Data Visualization · Business Analysis
-📧 rasoolpinjari0@gmail.com
-🔗 LinkedIn: [www.linkedin.com/in/drasool7663]
-🔗 GitHub: [www.github.com/DRasool7013]
+📧 arshadshaik20@gmail.com
+🔗 LinkedIn: [https://www.linkedin.com/in/s-arshad786/]
+🔗 GitHub: [https://github.com/arshadshaikbasha/]
 •  [Portfolio](#)
 
 
