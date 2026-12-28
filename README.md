@@ -2,7 +2,7 @@
 
 An interactive **Excel sales analytics dashboard** for **Zepto**, built to track sales performance, customer behavior, order fulfillment, and payment trends using **PivotTables, PivotCharts, and Slicers** — a fully click-to-filter dashboard with no external tools or formulas required by the end user.
 
-![Zepto Sales Dashboard](https://github.com/DRasool7013/Zepto-Sales-Dashboard/blob/main/Zepto%20Sales%20Dashboard.png)
+![Zepto Sales Dashboard](https://github.com/arshadshaikbasha/Zepto-Sales-Dashboard/blob/main/zepto%20sales%20dashboard%20image.png)
 
 ---
 
