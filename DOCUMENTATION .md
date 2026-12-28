@@ -18,7 +18,7 @@ Build a fully interactive, formula-and-slicer-driven **Excel sales dashboard** f
 
 ## 🗃️ Dataset Description
 
-**Source file:** [`data/zepto_sales_raw_table.xlsx`](https://github.com/DRasool7013/Zepto-Sales-Dashboard/blob/main/zepto_sales_raw%20table.xlsx)
+**Source file:** [`data/zepto_sales_raw_table.xlsx`]()
 
 The raw dataset is a transaction-level table of Zepto sales orders, with one row per order line, including fields such as:
 
